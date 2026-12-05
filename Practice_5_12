@@ -1,0 +1,61 @@
+import java.util.scanner;
+
+        class Box{
+            String name;
+            String from;
+            String to;
+            String contents;
+            double weight;
+
+            Box(String name, String from, String to, String contents, double weight){
+            this.name = name;
+            this.from = from;
+            this.to = to;
+            this.contents = contents;
+            this.weight = weight;
+        }
+            void setName(String n){
+                name = n;
+            }
+
+            void setFrom(String f){
+                from = f;
+        }
+
+            void setTo(String t){
+                to = t;
+            }
+
+            void setContents(String c){
+                contents = c;
+            }
+
+            void setWeight(String w){
+                weight = w;
+            }
+
+            void showIt(){
+                System.out.println("Данные о текущей коробке: ");
+                System.out.println("Название коробки " + name);
+                System.out.println("От кого: " + from);
+                System.out.println("Кому: " + to);
+                System.out.println("Содержание: " + contents);
+                System.out.println("Вес: %.2f " + weight);
+            }
+        }
+        class Robot {
+            private Box box;
+
+            void receive(Box b){
+                box = b;
+                System.out.println("Робот взял коробку");
+            }
+
+            boolean hBox(){
+                return box != null;
+            }
+
+            void changeName(String n){
+            if (hBox != 0);
+            }
+        }
